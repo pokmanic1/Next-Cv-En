@@ -27,6 +27,10 @@ const arr = [
     { id: 13, name: 'GitHub Actions', img: '/GithubActions.svg' },
     { id: 14, name: 'Redis', img: '/Redis.svg' },
     { id: 15, name: 'Nginx', img: '/Nginx.svg' },
+    { id: 16, name: 'Python', img: '/Python.svg' },
+    { id: 17, name: 'FastAPI', img: '/FastAPI.svg' },
+    { id: 18, name: 'AI / LLM', img: '/AI.svg' },
+    { id: 19, name: 'PHP', img: '/PHP.svg' },
 ]
 
 const Hero = () => {
@@ -204,11 +208,11 @@ const Hero = () => {
                         <h1 className='h1Skill text-center font-bold text-blue-600 heading-accent text-[22px] sm:text-[26px] md:text-[30px] leading-tight mb-5'>
                             Skills
                         </h1>
-                        <div className='flex flex-wrap justify-center gap-2 sm:gap-2.5 max-w-2xl mx-auto'>
+                        <div className='flex flex-wrap justify-center gap-2 sm:gap-2 max-w-2xl mx-auto'>
                             {arr.map((item) => (
                                 <div
                                     key={item.id}
-                                    className='skillCard flex items-center justify-center gap-2 px-2.5 py-1.5 bg-white border border-slate-100 shadow-sm rounded-lg hover:shadow-lg hover:shadow-blue-200/60 hover:border-blue-300 transition-all duration-200 hover:-translate-y-1 cursor-default'
+                                    className='skillCard flex items-center justify-center gap-2 px-2 py-1 bg-white border border-slate-100 shadow-sm rounded-lg hover:shadow-lg hover:shadow-blue-200/60 hover:border-blue-300 transition-all duration-200 hover:-translate-y-1 cursor-default'
                                 >
                                     <img
                                         src={item.img}

@@ -108,8 +108,8 @@ const Portofoliu = () => {
 
         setCurectshowSection((prev) => {
             const next = prev + x;
-            if (next > 5) return 0;
-            if (next < 0) return 5;
+            if (next > 6) return 0;
+            if (next < 0) return 6;
             return next;
         });
 
@@ -837,6 +837,43 @@ const Portofoliu = () => {
                                         className="w-5 h-5"
                                     />
                                 </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                {/* ------------------------------------------------------------------------------------------------------------------------------------------- */}
+                {/* ------------------------------------------------------------------------------------------------------------------------------------------- */}
+                {/* ------------------------------------------------------------------------------------------------------------------------------------------- */}
+
+                <div className={`col-center w-full h-full bg-white  gap-4 sm:gap-5 md:gap-6 rounded-2xl shadow-2xl p-[4px] sm:p-[6px] md:p-[8px] lg:p-[10px] ${curectshowSection === 6 ? 'flex' : 'hidden'}`}>
+
+                    <div className='card1 project-card w-full h-full col-center rounded-xl overflow-hidden bg-white shadow-md ring-1 ring-black/5'>
+                        <div className='w-full h-full flex flex-col text-center p-3 sm:p-4 gap-2 sm:gap-3'>
+                            <h1 className='titlu text-xl sm:text-2xl font-bold text-blue-700 heading-accent ' >1 Python AI Project</h1>
+                            <div>
+                                <p className='pDEspreMine block text-center text-black text-[12px] sm:text-[13px] mb-2'>
+                                    <span className='font-semibold text-blue-800'>Review Analyzer</span> turns customer reviews into a simple AI-powered report. My first step into AI and LLM integration.
+                                </p>
+
+                                <ul className='detalii text-left mx-auto w-fit max-w-[1300px] space-y-0.5 text-[11px] sm:text-[12px] text-black/80'>
+                                    <li>&bull; <span className='font-semibold text-blue-600'>FastAPI backend</span> with Pydantic validation.</li>
+                                    <li>&bull; <span className='font-semibold text-blue-600'>Gemini API</span> classifies each review by sentiment, score and theme, with schema-enforced JSON output.</li>
+                                    <li>&bull; <span className='font-semibold text-blue-600'>Streamlit dashboard</span> with file upload, live progress and charts.</li>
+                                    <li>&bull; <span className='font-semibold text-blue-600'>SQLite</span> storage and parallel API calls for faster batches.</li>
+                                </ul>
+
+                                <p className='detalii block text-center text-black/80 text-[11px] sm:text-[12px] mt-2 max-w-[900px] mx-auto'>
+                                    <span className='font-semibold text-blue-800'>Stack:</span> Python, FastAPI, Gemini API, Streamlit, SQLite.
+                                </p>
+                            </div>
+                            <div className="relative  mx-auto mt-auto rounded-xl  ">
+                                <img
+                                    src="/ReviewAnalyzer.png"
+                                    alt="Review Analyzer report"
+                                    className="block w-full max-w-[650px] max-h-[40vh] object-cover object-top rounded-xl border border-gray-200 shadow-2xl "
+                                />
                             </div>
                         </div>
                     </div>
